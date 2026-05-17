@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ Electricity Bill Estimator"
+            android:textColor="@color/text_white"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="6dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter your details below to estimate your monthly bill"
+            android:textColor="@color/text_light"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:paddingBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Month"
+                android:textColor="@color/text_white"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingBottom="6dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerMonth"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/input_bg"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="14dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Units Used (kWh) — min 1, max 1000"
+                android:textColor="@color/text_white"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/etUnit"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/input_bg"
+                android:hint="e.g. 250"
+                android:hintTextColor="@color/text_hint"
+                android:textColor="@color/text_white"
+                android:inputType="number"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="14dp"/>
+
+            <TextView
+                android:id="@+id/tvRebateValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rebate: 0%"
+                android:textColor="@color/text_white"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingBottom="6dp"/>
+
+            <SeekBar
+                android:id="@+id/seekBarRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="5"
+                android:progress="0"
+                android:progressTint="@color/accent_yellow"
+                android:thumbTint="@color/accent_yellow"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Slide to set rebate between 0% and 5%"
+                android:textColor="@color/text_hint"
+                android:textSize="11sp"
+                android:paddingTop="4dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="CALCULATE BILL"
+            android:textColor="@color/bg_dark"
+            android:textStyle="bold"
+            android:backgroundTint="@color/accent_yellow"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:id="@+id/tvResultSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/result_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calculation Result"
+                android:textColor="@color/accent_yellow"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvTotalCharges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/text_white"
+                android:textSize="15sp"
+                android:paddingBottom="4dp"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvFinalCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/accent_yellow"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSaveToDb"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="SAVE TO DATABASE"
+            android:textColor="@color/text_white"
+            android:textStyle="bold"
+            android:backgroundTint="@color/purple_medium"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnViewList"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="View Records"
+                android:textColor="@color/text_white"
+                android:backgroundTint="@color/purple_dark"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnAbout"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="About"
+                android:textColor="@color/text_white"
+                android:backgroundTint="@color/purple_dark"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

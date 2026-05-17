@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:src="@drawable/profile"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/card_bg"
+            android:padding="3dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ Electricity Bill Estimator"
+            android:textColor="@color/accent_yellow"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ICT602 – Mobile Technology and Development"
+            android:textColor="@color/text_light"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:paddingBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Developer Information"
+                android:textColor="@color/accent_yellow"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Name:  Afifah Binti Muhammad Syukor"
+                android:textColor="@color/text_white"
+                android:textSize="14sp"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student ID:  2025128857"
+                android:textColor="@color/text_white"
+                android:textSize="14sp"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Section:  CDCS2405C"
+                android:textColor="@color/text_white"
+                android:textSize="14sp"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Course:  ICT602 – Mobile Technology and Development"
+                android:textColor="@color/text_white"
+                android:textSize="14sp"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© 2025 Afi. All rights reserved."
+                android:textColor="@color/text_hint"
+                android:textSize="12sp"
+                android:paddingTop="6dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use the App"
+                android:textColor="@color/accent_yellow"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_white"
+                android:textSize="13sp"
+                android:lineSpacingExtra="6dp"
+                android:text="1. Select the month from the dropdown menu.\n\n2. Enter your electricity units used (1 – 1000 kWh).\n\n3. Slide the rebate bar to set rebate percentage (0% – 5%).\n\n4. Tap CALCULATE BILL to view your total charges and final cost after rebate.\n\n5. Tap SAVE TO DATABASE to store the record locally.\n\n6. Tap VIEW RECORDS to see all saved bills in a list.\n\n7. Tap any item in the list to view full details.\n\n8. From the detail page you can EDIT or DELETE the record."/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔗 Application Website"
+                android:textColor="@color/accent_yellow"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tap the link below to visit the app GitHub page:"
+                android:textColor="@color/text_light"
+                android:textSize="12sp"
+                android:paddingBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvGithubUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="https://github.com/AfifahSyukorcode/ElectricityBillApp"
+                android:textColor="#4FC3F7"
+                android:textSize="13sp"
+                android:clickable="true"
+                android:focusable="true"
+                android:textStyle="bold"
+                android:paddingTop="2dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
